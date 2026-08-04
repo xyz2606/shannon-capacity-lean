@@ -1,3 +1,20 @@
+## Update (2026-08-04)
+
+Building on the methods of [arXiv:2607.27869](https://arxiv.org/abs/2607.27869),
+an extension of the product lemma was discovered through multiple rounds of
+interaction with OpenAI's GPT-5.6 Sol.  The resulting construction,
+formally verified in Lean 4, gives
+
+$$\Theta(C_7) \ge 3.258814076513336094.$$
+
+This Lean verification is implemented as a fork of the formalisation by Pjotr Buys, Sven Polak and Jeroen Zuiddam [arXiv:2607.29681](https://arxiv.org/abs/2607.29681), and reuses their definitions and proof infrastructure; we gratefully acknowledge their contribution.
+
+To verify this new bound, run:
+
+    lake build ShannonBounds.RefinedC7
+
+The strengthened product lemma opens up a larger space of constructions, suggesting that more extensive computational searches may yield further incremental improvements to this bound.
+
 # Lean-verified lower bounds for the Shannon capacity of odd cycles
 
 A Lean 4 formalisation of lower bounds on the Shannon capacity of odd cycles,
