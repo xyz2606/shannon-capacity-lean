@@ -1,4 +1,32 @@
-## Update (2026-08-04)
+## Update (2026-08-07)
+
+We first partition $I \cup X \cup Q$ into nine independent sets $B\setminus O$, $B \cap O$, $O\setminus B$, $H$, $V$, $P^{\mathrm H} \cap R$, $P^{\mathrm H} \cap Q$, $P^{\mathrm V} \cap R$, and $P^{\mathrm V} \cap Q$. We then refine this partition according to the adjacency profiles of the vertices with respect to the nine sets, obtaining a finer partition $\mathcal P$ into 16 classes.
+
+Every independent set in a strong power of the quotient graph
+
+$$
+C_7^{\boxtimes 5}[I \cup X \cup Q] / \mathcal P
+$$
+
+can be lifted to an independent set in the corresponding strong power of $C_7^{\boxtimes 5}$. By dropping the requirement that every submodule in our construction be a gadget and using heuristic search, we obtain the following Lean-verified bounds:
+
+$$
+\alpha\left(C_7^{\boxtimes 220}\right) \ge 74690243044356741976368805426708080241846359544990263395003254321783358028629960695228406307759428738375010943873,
+$$
+
+and
+
+$$\Theta(C_7) \ge 3.258819379708504286502993629685177380491162059796328117312647921886119795170086415981279911357277897897594439.$$
+
+To verify this new bound, run:
+
+    lake build ShannonBounds.ImprovedC7
+
+The exact independent-set theorem is
+`ShannonBounds.ImprovedC7.alpha_strongPower_ge`; the principal capacity theorem
+is `ShannonBounds.ImprovedC7.shannonCapacity_cycleGraph_7_ge`.
+
+## Previous update (2026-08-04)
 
 Building on the methods of [arXiv:2607.27869](https://arxiv.org/abs/2607.27869),
 an extension of the product lemma was discovered through multiple rounds of
